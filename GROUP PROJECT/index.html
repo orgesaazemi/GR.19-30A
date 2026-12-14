@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h2 class="logo">SCENTÉ<span> </span>
+             </h2>
+
+          <nav>
+            <a href="#home">Home</a>
+            <a href="#shop">Shop</a>
+             <a href="#about">About</a>  
+            <a href="#contact">Contact</a>
+        </nav>
+         
+        <button onclick="opencart()">Bag <span id="cartCount">0</span></button>
+     </header>
+          
+     <section class="hero" id="home">
+        <div class="hero-text">
+            <p>THE ART OF FRAGRANCE</p>
+            <h1>Find the scent<br> that feels like 
+            <i>you</i></h1>
+            <p>Discover beautiful fragrances made for every moment</p>
+            <a href="#shop"class="btn">SHOP NOW →</a>
+        </div>
+
+        <img src="images/photo-1594035910387-fea47794261f.jfif" alt="Perfume">
+     </section>
+
+     <section class="shop" id="shop">
+        <h1>Our collection</h1>
+        <p>Find your favorite flagrance.</p>
+
+        <input type="text" id="search"
+        placeholder="Search perfume..."
+        oninput="searchProducts()">
+
+        <div class="filters">
+            <button onclick="filterProducts('All')">All</button>
+            <button onclick="filterProducts('For her')">For Her</button>
+             <button onclick="filterProducts('For Him')">For Him</button>
+              <button onclick="filterProducts('Unisex')">Unisex</button>
+            </div>
+
+            <div class="products" id="products"></div>
+     </section>
+
+     <section class="about" id="about">
+     <img src="images/photo-1608571423902-eed4a5ad8108.jfif" alt="Perfume collection">
+     </section>
+     
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script src="js/main.js"></script>
+    
+</body>
+</html>
