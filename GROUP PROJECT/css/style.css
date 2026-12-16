@@ -1,0 +1,32 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background: #fcfaf7;
+    color: #29231f;
+}
+
+header{
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+padding: 25px 7%;
+background: #f6f0e8;
+}
+
+.logo,footer h2{
+    font-family: Georgia,serif;
+    initial-letter: 4px;
+}
+
+.logo span,footer span {
+    color: #ad8060;
+}
